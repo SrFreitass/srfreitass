@@ -1,16 +1,31 @@
-<h2 align="center">⚡ - freitas in https://freitasdev.com.br on main λ</h2> 
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/header-mobile.svg">
+  <img src="./assets/header.svg" width="100%" alt="Guilherme Freitas">
+</picture>
 
-👋 Olá! Sou Guilherme Freitas (freitasdev), desenvolvedor de software. Estudo desenvolvimento desde de 2023 e atualmente foco em engenharia e arquitetura de software. Gosto de criar aplicações performáticas, escaláveis e bem projetadas, explorando novas tecnologias e boas práticas de código.
+👋 Olá! Sou Guilherme Freitas (**freitasdev**), desenvolvedor front-end na [**Squadra Digital**](https://www.squadra.com.br/) e cofundador da [**OrionXS**](https://orionxs.com.br), em Campo Grande, MS. Desenvolvo software desde 2023, com foco em engenharia e arquitetura, e também crio soluções com IA.
 
-#### 💻 Hard Skills
-React, NextJS, NodeJS, TypeScript, JavaScript, PHP, Python, Fastify, Docker, GNU/Linux
+🌐 [freitasdev.com.br](https://freitasdev.com.br) · 💬 [LinkedIn](https://www.linkedin.com/in/guilherme-freitas-do-nascimento-53b804266/)
 
-#### 💼 Experiência profissional
-- Desenvolvedor Front-End na [Squadra Digital](https://www.squadra.com.br/)
+## <img src="./assets/orionxs.png" height="56" alt="OrionXS">
 
-### 📚 Educação
-- Cursando Ciência da Computação - [Universidade Católica Dom Bosco](https://ucdb.br)
-- Técnico em Desenvolvimento de Sistemas - [Senac Hub Academy](https://ms.senac.br)
+A OrionXS faz software sob medida para a indústria de autopeças. Conheça em [orionxs.com.br](https://orionxs.com.br).
 
-### 📲 Entrar em contato comigo
-- [LinkedIn](https://www.linkedin.com/in/guilherme-freitas-do-nascimento-53b804266/)
+## 💻 Stack
+
+- **Front-end:** TypeScript, JavaScript, React, Next.js
+- **Back-end:** Node.js, Fastify, PHP, Python
+- **Dados e infra:** PostgreSQL, MySQL, Docker, GNU/Linux
+- **IA:** Claude Code
+
+## 💼 Trajetória
+
+- **Desenvolvedor front-end** · [Squadra Digital](https://www.squadra.com.br/) · dez. 2025 – atual
+- **Cofundador** · [OrionXS](https://orionxs.com.br) · atual
+- **Desenvolvedor full-stack** · [Baikal Security](https://baikalsec.com) · ago. 2025 – dez. 2025
+- **Desenvolvedor mobile** · [Gerente Boviplan (Gerbov)](https://www.gerbov.com.br/) · dez. 2024 – jun. 2025
+
+## 📚 Educação
+
+- **Ciência da Computação** · [Universidade Católica Dom Bosco](https://ucdb.br) · cursando
+- **Técnico em Desenvolvimento de Sistemas** · [Senac Hub Academy](https://ms.senac.br) · mar. 2024 – jan. 2026
